@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TP4_OuerhaniSyrine</string>
+    <string name="no_city_selected">Aucune ville sélectionnée</string>
+    <string name="selected_city_format">Ville sélectionnée : %s</string>
+    <string name="go_to_grid">Go to GridActivity</string>
+    <string name="go_to_world">Go to WorldActivity</string>
+    <string name="selection_title">Sélection du Continent et Pays</string>
+    <string name="lbl_continent">Continent :</string>
+    <string name="lbl_pays">Pays :</string>
+    <string name="default_result">Continent - ; Pays -</string>
+    <string name="btn_wiki">Consulter sur Wikipédia</string>
+</resources>
